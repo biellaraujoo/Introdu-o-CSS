@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+         P {
+            background-color: green;
+         }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./index.html">Página inicial
+            </a>
+        </nav>
+    </header>
+    <main>
+        <h1>
+            Introdução CSS
+        </h1>
+        <section id="sectionCss"> <!--Explicação do CSS-->
+            <h2>
+                CSS
+            </h2>
+            <p>
+                CSS, sigla para Cascading Style Sheets (Folhas de Estilo em Cascata), é uma linguagem de estilos usada para definir a aparência visual de páginas web criadas em HTML ou XML. Ela separa o conteúdo (HTML) do design, permitindo controlar cores, fontes, tamanhos, espaçamentos, layouts responsivos e animações.
+            </p>
+        </section>
+        <section> <!--Tipos de CSS-->
+            <h2>
+                Tipos de CSS
+            </h2>
+            <article> <!--CSS inline-->
+                <h3>
+                    CSS Inline
+                </h3>
+                <p style="background-color: chocolate; color: black;">
+                    é quando o CSS é aplicado dentro da própria Tag, utilizamps sempre como atributo: ele tem PRIORIDADE 1 
+                </p>
+            </article>
+            <article>
+                <h3 id="css-interno"><!--CSS interno-->
+                    CSS Interno
+                </h3>
+                    <p class="paragrafoCss">
+                        Utilizamos dentro do proprio documento HTML (dentro da Tag "head"), precisamos utilizar a Tag style para para usa-lo. PRIORIDADE 2
+                    </p>
+            </article>
+            <article>
+                <h3><!--CSS externo-->
+                    CSS externo
+                </h3>
+                <p>
+                    É a forma mais utiliada. Para usar, teos que criar um arquivo do tipo : .css que é vínvulado com o meu HTML atraves de uma TAG.
+                </p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>
+            sabrina
+        </p>
+    </footer>
+
+
+</body>
+</html>
